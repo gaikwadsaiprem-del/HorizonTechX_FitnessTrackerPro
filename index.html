@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fitness Tracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🏃 Fitness Tracker Pro</h1>
+
+    <button onclick="toggleDarkMode()">
+        🌙 Dark Mode
+    </button>
+
+    <hr>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h3>Total Workouts</h3>
+            <p id="totalWorkouts">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Calories</h3>
+            <p id="totalCaloriesCard">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Minutes</h3>
+            <p id="totalMinutes">0</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h2>Add Workout</h2>
+
+    <input
+        type="text"
+        id="workout"
+        placeholder="Workout Name">
+
+    <input
+        type="number"
+        id="duration"
+        placeholder="Duration (Minutes)">
+
+    <input
+        type="number"
+        id="calories"
+        placeholder="Calories Burned">
+
+    <button onclick="addWorkout()">
+        Add Workout
+    </button>
+
+    <hr>
+
+    <h2>Set Daily Goal</h2>
+
+    <input
+        type="number"
+        id="goal"
+        placeholder="Enter Goal Calories">
+
+    <button onclick="setGoal()">
+        Set Goal
+    </button>
+
+    <br><br>
+
+    <div class="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <h3 id="progressText">
+        0 / 500 Calories
+    </h3>
+
+    <hr>
+
+    <h2>Search Workout</h2>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search Workout"
+        onkeyup="searchWorkout()">
+
+    <hr>
+
+    <h2>BMI Calculator</h2>
+
+    <input
+        type="number"
+        id="height"
+        placeholder="Height (cm)">
+
+    <input
+        type="number"
+        id="weight"
+        placeholder="Weight (kg)">
+
+    <button onclick="calculateBMI()">
+        Calculate BMI
+    </button>
+
+    <h3 id="bmiResult"></h3>
+
+    <hr>
+
+    <h2>Workout History</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Workout</th>
+                <th>Duration</th>
+                <th>Calories</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="workoutTable">
+        </tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
